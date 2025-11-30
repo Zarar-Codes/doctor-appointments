@@ -1,0 +1,44 @@
+
+body {
+  background-color: #f7cca8;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.title {
+  font-size: 50px;
+  color: #f0a300;
+  font-weight: bold;
+  margin-top: 40px;
+}
+
+.subtitle {
+  font-size: 25px;
+  color: purple;
+  margin-bottom: 30px;
+}
+
+table {
+  width: 70%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 22px;
+}
+
+th {
+  background-color: #8cc63f;
+  color: black;
+  padding: 15px;
+  border: 1px solid green;
+}
+
+td {
+  padding: 15px;
+  border: 1px solid green;
+}
+
+.footer {
+  color: green;
+  font-size: 22px;
+  margin-top: 30px;
+}
